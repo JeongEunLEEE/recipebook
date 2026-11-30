@@ -120,7 +120,7 @@
   var readyResolve, ready = new Promise(function (r) { readyResolve = r; });
   function css() {
     var st = document.createElement('style');
-    st.textContent = '.aibox,[data-act=reffill],[data-act=refpend],#bkbtn{display:none!important}' +
+    st.textContent = '[hidden]{display:none!important}.aibox,[data-act=reffill],[data-act=refpend],#bkbtn{display:none!important}' +
       '#sb-login{position:fixed;inset:0;z-index:100;background:var(--wall,#faf7f1);display:grid;place-items:center;padding:20px}' +
       '#sb-login form{background:#fff;border:1px solid #e8e3da;border-radius:14px;padding:28px 24px;width:min(380px,100%);display:grid;gap:12px}' +
       '#sb-login h1{font-family:"Noto Serif KR",serif;font-weight:400;font-size:26px;margin:0 0 4px}' +
